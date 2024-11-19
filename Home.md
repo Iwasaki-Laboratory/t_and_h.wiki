@@ -45,7 +45,8 @@ Switch Bot APIでWebhookの機能が存在するため、そちらを使用す�
 
 Cloud Functionを使用せずNext.jsでAPIを用意してPub/Subから用意したAPIを呼ぶ方法でも同じ機能が実現可能でシステムの管理も楽ですが、今回のような組み合わせとする事で、Google Cloudで完結することが出来、プログラム側でアクセス元のIPアドレスを制限するなどのセキュリティに関する処置を行う必要が無いため、このような構成としております。
 
-![image](https://github.com/user-attachments/assets/795ec2a0-75fc-4170-a540-da67a53a65d6)
+![image](https://github.com/user-attachments/assets/bcd364c5-6593-4e2f-9d97-6c46bbb29f14)
+
 
 
 ## 所感
