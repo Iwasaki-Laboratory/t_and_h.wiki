@@ -1,4 +1,4 @@
-# Switch Bot温湿度計による温湿度データの取得と表示
+# Switch Bot APIを使用した温湿度の取得と表示
 
 ## 概要
 Next.jsやFirebaseの練習を目的として作成しました。Google Cloudの機能自体を使うのは今回が初めてとなります。
